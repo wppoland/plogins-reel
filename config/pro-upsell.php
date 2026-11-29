@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 19,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => '360° spin, autoplay rules, CDN lazy media and per-variation galleries (WooCommerce before 11.1) ship in the current PRO release.',
-        'pl' => 'Wszystkie funkcje PRO, spin 360°, reguły autoplay, CDN lazy media i galeria per wariant (WooCommerce przed 11.1), są dostępne w bieżącym wydaniu.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Per-variation gallery (WooCommerce before 11.1)', 'desc' => 'Assign gallery images from the media library to each variation; the main image swaps when the variation is chosen. From WooCommerce 11.1 its own variation gallery field does this, and images already mapped keep working.'],
