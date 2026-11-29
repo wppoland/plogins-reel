@@ -24,19 +24,19 @@ return [
     'features'   => [
         [
             'en' => ['title' => 'Per-variation gallery (WooCommerce before 11.1)', 'desc' => 'Assign gallery images from the media library to each variation; the main image swaps when the variation is chosen. From WooCommerce 11.1 its own variation gallery field does this, and images already mapped keep working.'],
-            'pl' => ['title' => 'Galeria per wariant (WooCommerce przed 11.1)', 'desc' => 'Przypisz obrazy z biblioteki mediów do każdego wariantu; główny obraz zmienia się po wyborze wariantu. Od WooCommerce 11.1 robi to własne pole galerii wariantu WooCommerce, a już przypisane obrazy działają dalej.'],
+            'pl' => ['title' => 'Galeria dla wariantu (WooCommerce przed 11.1)', 'desc' => 'Przypisz obrazy z biblioteki mediów do każdego wariantu; główny obraz zmienia się po wyborze wariantu. Od WooCommerce 11.1 robi to własne pole galerii wariantu WooCommerce, a już przypisane obrazy działają dalej.'],
         ],
         [
             'en' => ['title' => '360-degree spin', 'desc' => 'Ordered spin frames on the Reel tab; drag/swipe/keyboard viewer with reserved aspect ratio above the gallery.'],
-            'pl' => ['title' => 'Spin 360 stopni', 'desc' => 'Sekwencja klatek na zakładce Reel; viewer z przeciąganiem, swipe i klawiszami strzałek, z zarezerwowanym aspect ratio.'],
+            'pl' => ['title' => 'Obrót 360 stopni', 'desc' => 'Kolejne klatki obrotu na zakładce Reel; podgląd nad galerią obraca się przeciąganiem, przesunięciem palca i strzałkami na klawiaturze, a miejsce na niego jest zarezerwowane z góry.'],
         ],
         [
             'en' => ['title' => 'Video autoplay rules', 'desc' => 'Reel > Video Autoplay: skip mobile autoplay, play in-view only and respect prefers-reduced-motion when FREE autoplay is on.'],
-            'pl' => ['title' => 'Reguły autoplay wideo', 'desc' => 'Reel > Video Autoplay: bez autoplay na mobile, start po wejściu w viewport i szacunek prefers-reduced-motion, gdy autoplay w FREE jest włączony.'],
+            'pl' => ['title' => 'Reguły autoodtwarzania wideo', 'desc' => 'Reel > Video Autoplay: bez autoodtwarzania na urządzeniach mobilnych, start dopiero, gdy wideo jest widoczne na ekranie, i uwzględnienie prefers-reduced-motion, gdy autoodtwarzanie w darmowym Reel jest włączone.'],
         ],
         [
-            'en' => ['title' => 'CDN & lazy media', 'desc' => 'Reel > CDN Media: rewrite upload URLs to a CDN origin and defer spin-frame preloads and self-hosted video until in-view.'],
-            'pl' => ['title' => 'CDN i leniwe media', 'desc' => 'Reel > CDN Media: przepisywanie URL-i uploadów na CDN oraz opóźnione ładowanie klatek spinu i self-hosted wideo do wejścia w viewport.'],
+            'en' => ['title' => 'CDN & lazy media', 'desc' => 'Reel > CDN Media: rewrite spin-frame and variation-gallery image URLs to a CDN origin and defer spin-frame preloads and self-hosted video until in-view.'],
+            'pl' => ['title' => 'CDN i leniwe ładowanie', 'desc' => 'Reel > CDN Media: adresy klatek obrotu i obrazów galerii wariantów przepisane na CDN oraz ładowanie klatek i wideo z własnego serwera dopiero, gdy pojawią się na ekranie.'],
         ],
     ],
 ];
