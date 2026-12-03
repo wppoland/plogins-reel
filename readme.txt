@@ -1,6 +1,6 @@
 === Reel - Product Gallery Zoom & Video for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, product gallery, product video, image zoom, lightbox
+Tags: product gallery, product video, product image zoom, image zoom, lightbox
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
