@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Plogins Reel for WooCommerce 0.2.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plogins-reel\n"
-"POT-Creation-Date: 2026-10-23T19:39:00+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:47:39+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:25:13+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
@@ -495,6 +495,12 @@ msgstr ""
 
 #: templates/lightbox.php:43
 msgid "Next image"
+msgstr ""
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:438
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
 msgstr ""
 
 #~ msgid "Wkrótce"
