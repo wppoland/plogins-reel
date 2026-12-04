@@ -174,6 +174,12 @@ YouTube and Vimeo videos start as a poster image. For YouTube the shopper's brow
 
 Plogins Reel is fully translatable and ships the `plogins-reel.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Reel stores its settings, per-product video URLs and cached embeds in your WordPress database and sets no cookies of its own; when a product video is a YouTube, Vimeo or other oEmbed link, your server requests the player markup from that provider and the shopper's browser loads the poster and player from it.
+
+Full details: [plogins.com/plogins-reel/privacy/](https://plogins.com/plogins-reel/privacy/)
+
 == Changelog ==
 
 = 1.1.11 =

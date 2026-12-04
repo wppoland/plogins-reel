@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Plugins - Plogins Reel &#8211; Product Gallery Zoom "
 "&amp; Video for WooCommerce - Stable (latest release)\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plogins-reel\n"
-"POT-Creation-Date: 2026-10-23T19:39:00+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:47:39+00:00\n"
 "PO-Revision-Date: 2026-08-13 09:12:42+0000\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
@@ -500,6 +500,12 @@ msgstr ""
 
 #: templates/lightbox.php:43
 msgid "Next image"
+msgstr ""
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:438
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
 msgstr ""
 
 #~ msgid "Wkrótce"
