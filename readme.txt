@@ -4,7 +4,7 @@ Tags: product gallery, product video, product image zoom, image zoom, lightbox
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.1.11
+Stable tag: 1.1.12
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -29,7 +29,8 @@ Reel upgrades the WooCommerce single product gallery with product image zoom, an
   in the gallery itself as the last slide with a play thumbnail.
   The video sits in a 16:9 frame sized with `aspect-ratio`, so its space is held
   before it loads. YouTube and Vimeo show a poster and a play button; the player
-  loads only when the shopper presses play, and YouTube plays from
+  loads only when the shopper presses play (with autoplay switched on, the
+  provider's player is embedded directly instead), and YouTube plays from
   youtube-nocookie.com.
 
 The markup is built in PHP and progressively enhanced by vanilla JavaScript (no
@@ -168,7 +169,7 @@ Reel makes no API calls or analytics requests of its own; the zoom, lightbox and
 
 The one exception is when you set a product's video URL to a YouTube, Vimeo or other oEmbed link. In that case WordPress core's own `wp_oembed_get()` fetches the embed markup from that provider, sending the video URL to the provider you chose so it can return the player; Reel caches the result in a transient to avoid repeat requests. No request is made for self-hosted (MP4/WebM) videos.
 
-YouTube and Vimeo videos start as a poster image. For YouTube the shopper's browser loads that poster from YouTube's image server (i.ytimg.com); for Vimeo your site fetches the thumbnail address once from Vimeo's oEmbed endpoint and caches it for a week. The player itself, from youtube-nocookie.com or player.vimeo.com, loads only after the shopper presses play. Use of those providers is governed by their own terms and privacy policies, e.g. YouTube (https://www.youtube.com/t/terms, https://policies.google.com/privacy) and Vimeo (https://vimeo.com/terms, https://vimeo.com/privacy).
+YouTube and Vimeo videos start as a poster image. For YouTube the shopper's browser loads that poster from YouTube's image server (i.ytimg.com); for Vimeo your site fetches the thumbnail address once from Vimeo's oEmbed endpoint and caches it for a week. The player itself, from youtube-nocookie.com or player.vimeo.com, loads only after the shopper presses play; with autoplay switched on it loads with the page, so the shopper's browser contacts the provider as soon as the page opens. Use of those providers is governed by their own terms and privacy policies, e.g. YouTube (https://www.youtube.com/t/terms, https://policies.google.com/privacy) and Vimeo (https://vimeo.com/terms, https://vimeo.com/privacy).
 
 == Translations ==
 
@@ -176,11 +177,15 @@ Plogins Reel is fully translatable and ships the `plogins-reel.pot` template. Tr
 
 == Privacy ==
 
-Reel stores its settings, per-product video URLs and cached embeds in your WordPress database and sets no cookies of its own; when a product video is a YouTube, Vimeo or other oEmbed link, your server requests the player markup from that provider and the shopper's browser loads the poster and player from it.
+Reel stores its settings, per-product video URLs and cached embeds in your WordPress database and sets no cookies of its own; when a product video is a YouTube, Vimeo or other oEmbed link, your server requests the player markup from that provider and the shopper's browser loads the poster from it, and the player after a click (or on page load when autoplay is on).
 
 Full details: [plogins.com/plogins-reel/privacy/](https://plogins.com/plogins-reel/privacy/)
 
 == Changelog ==
+
+= 1.1.12 =
+* Fixed: the readme said the video player loads only after the shopper presses play; with autoplay switched on the provider player is embedded directly.
+
 
 = 1.1.11 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
