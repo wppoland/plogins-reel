@@ -80,6 +80,8 @@ developed in the open, so bug reports and pull requests are welcome there.
 * Fully translatable: ships the `plogins-reel.pot` template, with Polish, German and Spanish delivered by the WordPress.org language pack.
 * HPOS and cart/checkout blocks compatible.
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Reel Pro ==
 
 Reel Pro is a separate paid plugin that extends Reel.
